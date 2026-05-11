@@ -1,0 +1,25 @@
+body{
+    padding-left: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.image{
+    width: 150px;
+}
+.card{
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    border-bottom: 5px solid lightpink;
+    background: rgb(187, 212, 228);
+    
+    
+}
+
+   
+
+
+
+
